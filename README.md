@@ -35,23 +35,23 @@
             </tr>
             <tr align="center">
                 <td>2°</td>
-                <td><a href="https://github.com/giverplay">giverplay</a></td>
+                <td><a href="https://github.com/ezequias2d">Ezequias Silva</a></td>
                 <td>175 ctr.</td>
             </tr>
             <tr align="center">
                 <td>3°</td>
-                <td><a href="https://github.com/ezequias2d">Ezequias Silva</a></td>
-                <td>93 ctr.</td>
+                <td><a href="https://github.com/giverplay">giverplay</a></td>
+                <td>175 ctr.</td>
             </tr>
             <tr align="center">
                 <td>4°</td>
                 <td><a href="https://github.com/DeyvedAntonio">Deyved Antonio</a></td>
-                <td>90 ctr.</td>
+                <td>97 ctr.</td>
             </tr>
             <tr align="center">
                 <td>5°</td>
-                <td><a href="https://github.com/artenlf">Luís Felipe Arten</a></td>
-                <td>62 ctr.</td>
+                <td><a href="https://github.com/bryanrafaelbueno">Bryan Rafael Bueno Ribeiro</a></td>
+                <td>42 ctr.</td>
             </tr>
             <tr align="center">
                 <td>6°</td>
@@ -65,18 +65,18 @@
             </tr>
             <tr align="center">
                 <td>8°</td>
-                <td><a href="https://github.com/bryanrafaelbueno">Bryan Rafael Bueno Ribeiro</a></td>
-                <td>35 ctr.</td>
-            </tr>
-            <tr align="center">
-                <td>9°</td>
                 <td><a href="https://github.com/oPedroPaes">Pedro Paes</a></td>
                 <td>21 ctr.</td>
             </tr>
             <tr align="center">
-                <td>10°</td>
+                <td>9°</td>
                 <td><a href="https://github.com/LuidiPiresHub">Luídi Pires</a></td>
                 <td>20 ctr.</td>
+            </tr>
+            <tr align="center">
+                <td>10°</td>
+                <td><a href="https://github.com/cookieukw">Cookie</a></td>
+                <td>18 ctr.</td>
             </tr>
         </tbody>
     </table>
@@ -93,5 +93,5 @@
 </div>
 
 <h6 align="right">
-  Esse perfil é atualizado diariamente!<br/> <i>2026-12-06 at 05:54:16 UTC +0000</i>
+  Esse perfil é atualizado diariamente!<br/> <i>2026-12-07 at 06:20:14 UTC +0000</i>
 <h6>
