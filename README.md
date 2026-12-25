@@ -31,22 +31,22 @@
             <tr align="center">
                 <td>1°</td>
                 <td><a href="https://github.com/ezequias2d">Ezequias Silva</a></td>
-                <td>4227 ctr.</td>
+                <td>5047 ctr.</td>
             </tr>
             <tr align="center">
                 <td>2°</td>
                 <td><a href="https://github.com/RafaZeero">Rafael Lima de Morais</a></td>
-                <td>1152 ctr.</td>
+                <td>1157 ctr.</td>
             </tr>
             <tr align="center">
                 <td>3°</td>
                 <td><a href="https://github.com/filipedeschamps">Filipe Deschamps</a></td>
-                <td>879 ctr.</td>
+                <td>1038 ctr.</td>
             </tr>
             <tr align="center">
                 <td>4°</td>
                 <td><a href="https://github.com/giverplay">giverplay</a></td>
-                <td>728 ctr.</td>
+                <td>825 ctr.</td>
             </tr>
             <tr align="center">
                 <td>5°</td>
@@ -61,22 +61,22 @@
             <tr align="center">
                 <td>7°</td>
                 <td><a href="https://github.com/cookieukw">Cookie</a></td>
-                <td>198 ctr.</td>
+                <td>206 ctr.</td>
             </tr>
             <tr align="center">
                 <td>8°</td>
-                <td><a href="https://github.com/gabrielcarvalhosouza">Gabriel Carvalho</a></td>
-                <td>177 ctr.</td>
+                <td><a href="https://github.com/daviirodrig">Davi Rodrigues</a></td>
+                <td>110 ctr.</td>
             </tr>
             <tr align="center">
                 <td>9°</td>
-                <td><a href="https://github.com/daviirodrig">Davi Rodrigues</a></td>
-                <td>102 ctr.</td>
+                <td><a href="https://github.com/Felipe-Takayuki">Felipe</a></td>
+                <td>79 ctr.</td>
             </tr>
             <tr align="center">
                 <td>10°</td>
-                <td><a href="https://github.com/Felipe-Takayuki">Felipe</a></td>
-                <td>79 ctr.</td>
+                <td><a href="https://github.com/ThaliaATS">ATS</a></td>
+                <td>72 ctr.</td>
             </tr>
         </tbody>
     </table>
@@ -93,5 +93,5 @@
 </div>
 
 <h6 align="right">
-  Esse perfil é atualizado diariamente!<br/> <i>2026-12-24 at 04:56:51 UTC +0000</i>
+  Esse perfil é atualizado diariamente!<br/> <i>2026-12-25 at 04:43:17 UTC +0000</i>
 <h6>
