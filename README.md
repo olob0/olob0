@@ -31,27 +31,27 @@
             <tr align="center">
                 <td>1°</td>
                 <td><a href="https://github.com/ezequias2d">Ezequias Silva</a></td>
-                <td>5807 ctr.</td>
+                <td>6534 ctr.</td>
             </tr>
             <tr align="center">
                 <td>2°</td>
                 <td><a href="https://github.com/RafaZeero">Rafael Lima de Morais</a></td>
-                <td>1164 ctr.</td>
+                <td>1167 ctr.</td>
             </tr>
             <tr align="center">
                 <td>3°</td>
                 <td><a href="https://github.com/filipedeschamps">Filipe Deschamps</a></td>
-                <td>1046 ctr.</td>
+                <td>1054 ctr.</td>
             </tr>
             <tr align="center">
                 <td>4°</td>
                 <td><a href="https://github.com/giverplay">giverplay</a></td>
-                <td>902 ctr.</td>
+                <td>904 ctr.</td>
             </tr>
             <tr align="center">
                 <td>5°</td>
                 <td><a href="https://github.com/DeyvedAntonio">Deyved Antonio</a></td>
-                <td>537 ctr.</td>
+                <td>548 ctr.</td>
             </tr>
             <tr align="center">
                 <td>6°</td>
@@ -70,13 +70,13 @@
             </tr>
             <tr align="center">
                 <td>9°</td>
-                <td><a href="https://github.com/Felipe-Takayuki">Felipe</a></td>
-                <td>88 ctr.</td>
+                <td><a href="https://github.com/rotinoM0">Matheus Fernandes</a></td>
+                <td>93 ctr.</td>
             </tr>
             <tr align="center">
                 <td>10°</td>
                 <td><a href="https://github.com/ThaliaATS">ATS</a></td>
-                <td>83 ctr.</td>
+                <td>89 ctr.</td>
             </tr>
         </tbody>
     </table>
@@ -93,5 +93,5 @@
 </div>
 
 <h6 align="right">
-  Esse perfil é atualizado diariamente!<br/> <i>2026-12-29 at 05:59:00 UTC +0000</i>
+  Esse perfil é atualizado diariamente!<br/> <i>2026-12-30 at 05:00:25 UTC +0000</i>
 <h6>
