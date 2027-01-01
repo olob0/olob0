@@ -10,7 +10,7 @@ jobs:
     steps:
       - name: 📂 Checkout
         id: checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
           ref: ${{ github.head_ref }}
@@ -18,7 +18,7 @@ jobs:
 
       - name: 🐍 Set up Python
         id: setup-python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -34,7 +34,7 @@ jobs:
 
       - name: 📦 Load cached venv
         id: cached-poetry-dependencies
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .venv
           key: venv-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/poetry.lock') }}
